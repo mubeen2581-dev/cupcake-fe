@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Cupcake Delights</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pdp-styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>🧁 Cupcake Delights</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pdp.html" class="active">Shop</a></li>
+                <li><a href="mix-match.html">Mix & Match</a></li>
+                <li><a href="checkout.html">Cart</a></li>
+            </ul>
+            <div class="nav-cart">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count" id="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Advanced Filters Section -->
+        <section class="advanced-filters">
+            <div class="filter-container">
+                <div class="filter-group">
+                    <label for="category-filter">Category:</label>
+                    <select id="category-filter">
+                        <option value="">All Categories</option>
+                        <option value="chocolate">Chocolate</option>
+                        <option value="vanilla">Vanilla</option>
+                        <option value="fruit">Fruit</option>
+                        <option value="specialty">Specialty</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="price-filter">Price Range:</label>
+                    <select id="price-filter">
+                        <option value="">All Prices</option>
+                        <option value="budget">Budget ($2.00 - $3.00)</option>
+                        <option value="mid">Mid-Range ($3.00 - $4.00)</option>
+                        <option value="premium">Premium ($4.00+)</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="popularity-filter">Popularity:</label>
+                    <select id="popularity-filter">
+                        <option value="">All Ratings</option>
+                        <option value="5">5 Stars</option>
+                        <option value="4">4+ Stars</option>
+                        <option value="3">3+ Stars</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="sort-filter">Sort By:</label>
+                    <select id="sort-filter">
+                        <option value="name">Name A-Z</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="popularity">Popularity</option>
+                        <option value="newest">Newest First</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="filter-actions">
+                <button class="btn btn-secondary" id="clear-filters">Clear Filters</button>
+                <button class="btn btn-primary" id="apply-filters">Apply Filters</button>
+            </div>
+        </section>
+
+        <!-- Products Grid with Enhanced Cards -->
+        <section class="products-section">
+            <div class="products-header">
+                <h2>Our Cupcake Collection</h2>
+                <p id="products-count">Showing <span id="showing-count">0</span> of <span id="total-count">0</span> cupcakes</p>
+            </div>
+            
+            <div class="product-grid" id="products-grid">
+                <!-- Products will be loaded dynamically -->
+            </div>
+            
+            <!-- Pagination -->
+            <div class="pagination" id="pagination">
+                <!-- Pagination will be generated dynamically -->
+            </div>
+        </section>
+
+        <!-- Quick View Modal -->
+        <div class="modal" id="quick-view-modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div class="modal-body" id="modal-body">
+                    <!-- Quick view content will be loaded here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Add to Cart Success Modal -->
+        <div class="modal" id="cart-success-modal">
+            <div class="modal-content cart-success">
+                <div class="modal-body">
+                    <div class="success-icon">✅</div>
+                    <h3>Added to Cart!</h3>
+                    <p id="cart-success-message"></p>
+                    <div class="modal-actions">
+                        <button class="btn btn-secondary" onclick="closeCartModal()">Continue Shopping</button>
+                        <button class="btn btn-primary" onclick="goToCart()">View Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: info@cupcakedelights.com</p>
+                <p>Phone: (555) 123-4567</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Cupcake Delights. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>

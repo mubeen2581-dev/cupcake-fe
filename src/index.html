@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cupcake Delights - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>🧁 Cupcake Delights</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="pdp.html">Shop</a></li>
+                <li><a href="mix-match.html">Mix & Match</a></li>
+                <li><a href="checkout.html">Cart</a></li>
+            </ul>
+            <div class="nav-cart">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count" id="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Delicious Cupcakes Made Fresh Daily</h2>
+                <p>Discover our amazing selection of handcrafted cupcakes with premium ingredients</p>
+                <div class="hero-buttons">
+                    <a href="pdp.html" class="btn btn-primary">Shop Now</a>
+                    <a href="mix-match.html" class="btn btn-secondary">Create Your Own</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <h3>Featured Cupcakes</h3>
+            <div class="product-grid" id="featured-products">
+                <!-- Products will be loaded dynamically -->
+            </div>
+        </section>
+
+        <section class="categories">
+            <h3>Shop by Category</h3>
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="category-icon">🍫</div>
+                    <h4>Chocolate</h4>
+                    <p>Rich and decadent chocolate cupcakes</p>
+                    <a href="pdp.html?category=chocolate" class="category-link">Shop Chocolate</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🍓</div>
+                    <h4>Fruit</h4>
+                    <p>Fresh and fruity flavor combinations</p>
+                    <a href="pdp.html?category=fruit" class="category-link">Shop Fruit</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🌰</div>
+                    <h4>Nutty</h4>
+                    <p>Crunchy and nutty textures</p>
+                    <a href="pdp.html?category=specialty" class="category-link">Shop Specialty</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🎂</div>
+                    <h4>Specialty</h4>
+                    <p>Unique and creative designs</p>
+                    <a href="pdp.html?category=specialty" class="category-link">Shop Specialty</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="mix-match-preview">
+            <div class="preview-content">
+                <div class="preview-text">
+                    <h3>Create Your Perfect Cupcake</h3>
+                    <p>Mix and match flavors, frostings, and toppings to create your dream cupcake. Our interactive builder lets you customize every aspect of your cupcake experience.</p>
+                    <ul class="features-list">
+                        <li>✨ 6 Base Flavors</li>
+                        <li>🎨 6 Frosting Options</li>
+                        <li>🌟 6 Topping Choices</li>
+                        <li>💝 Special Instructions</li>
+                    </ul>
+                    <a href="mix-match.html" class="btn btn-primary">Start Building</a>
+                </div>
+                <div class="preview-image">
+                    <div class="cupcake-demo">
+                        <div class="demo-base">🧁</div>
+                        <div class="demo-frosting">🥛</div>
+                        <div class="demo-toppings">✨</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <h3>What Our Customers Say</h3>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p>"The best cupcakes I've ever had! The mix & match feature is amazing."</p>
+                    <div class="testimonial-author">- Sarah M.</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p>"Fresh, delicious, and the checkout process was so smooth!"</p>
+                    <div class="testimonial-author">- Mike R.</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p>"Love being able to create my own unique cupcake combinations."</p>
+                    <div class="testimonial-author">- Lisa K.</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: info@cupcakedelights.com</p>
+                <p>Phone: (555) 123-4567</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <div class="quick-links">
+                    <a href="pdp.html">Shop All</a>
+                    <a href="mix-match.html">Custom Builder</a>
+                    <a href="checkout.html">View Cart</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Cupcake Delights. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>

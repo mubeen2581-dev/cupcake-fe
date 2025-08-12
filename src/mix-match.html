@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mix & Match - Cupcake Delights</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="mix-match-styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>🧁 Cupcake Delights</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pdp.html">Shop</a></li>
+                <li><a href="mix-match.html" class="active">Mix & Match</a></li>
+                <li><a href="checkout.html">Cart</a></li>
+            </ul>
+            <div class="nav-cart">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count" id="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="mix-match-header">
+            <h2>Create Your Perfect Cupcake</h2>
+            <p>Mix and match flavors, frostings, and toppings to create your dream cupcake</p>
+            <div class="builder-tips">
+                <div class="tip">
+                    <span class="tip-icon">💡</span>
+                    <span>Select a base flavor and frosting to get started</span>
+                </div>
+                <div class="tip">
+                    <span class="tip-icon">⭐</span>
+                    <span>Add toppings for extra flavor and texture</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="mix-match-builder">
+            <div class="builder-container">
+                <!-- Live Preview Section -->
+                <div class="builder-preview">
+                    <h3>Your Cupcake Preview</h3>
+                    <div class="cupcake-preview" id="cupcake-preview">
+                        <div class="preview-base" id="preview-base">🧁</div>
+                        <div class="preview-frosting" id="preview-frosting"></div>
+                        <div class="preview-toppings" id="preview-toppings"></div>
+                    </div>
+
+                    <div class="preview-details">
+                        <div class="cupcake-name" id="cupcake-name">Custom Cupcake</div>
+                        <div class="cupcake-description" id="cupcake-description">Select your base and frosting to see
+                            details</div>
+
+                        <div class="price-breakdown">
+                            <div class="price-row">
+                                <span>Base:</span>
+                                <span id="base-price">$0.00</span>
+                            </div>
+                            <div class="price-row">
+                                <span>Frosting:</span>
+                                <span id="frosting-price">$0.00</span>
+                            </div>
+                            <div class="price-row toppings-price" id="toppings-price-row" style="display: none;">
+                                <span>Toppings:</span>
+                                <span id="toppings-price">$0.00</span>
+                            </div>
+                            <div class="price-row total-price">
+                                <span>Total:</span>
+                                <span id="total-price">$0.00</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" id="add-to-cart" disabled>Add to Cart</button>
+                        <button class="btn btn-secondary" id="reset-builder">Reset Builder</button>
+                    </div>
+                </div>
+
+                <!-- Customization Options -->
+                <div class="builder-options">
+                    <!-- Base Flavor Selection -->
+                    <div class="option-group">
+                        <h4>Base Flavor <span class="required">*</span></h4>
+                        <p class="option-description">Choose your cupcake base flavor</p>
+                        <div class="option-buttons" id="base-options">
+                            <!-- Base options will be loaded dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- Frosting Selection -->
+                    <div class="option-group">
+                        <h4>Frosting <span class="required">*</span></h4>
+                        <p class="option-description">Select your preferred frosting</p>
+                        <div class="option-buttons" id="frosting-options">
+                            <!-- Frosting options will be loaded dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- Toppings Selection -->
+                    <div class="option-group">
+                        <h4>Toppings <span class="optional">(Optional)</span></h4>
+                        <p class="option-description">Add extra flavor and texture</p>
+                        <div class="option-buttons" id="topping-options">
+                            <!-- Topping options will be loaded dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- Special Instructions -->
+                    <div class="option-group">
+                        <h4>Special Instructions</h4>
+                        <textarea id="special-instructions" placeholder="Any special requests or dietary requirements?"
+                            rows="3"></textarea>
+                    </div>
+
+                    <!-- Quantity Selection -->
+                    <div class="option-group">
+                        <h4>Quantity</h4>
+                        <div class="quantity-selector">
+                            <button class="quantity-btn" id="decrease-quantity">-</button>
+                            <span id="quantity-display">1</span>
+                            <button class="quantity-btn" id="increase-quantity">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recently Created Cupcakes -->
+        <section class="recent-cupcakes">
+            <h3>Recently Created</h3>
+            <div class="recent-grid" id="recent-cupcakes">
+                <!-- Recently created cupcakes will be shown here -->
+            </div>
+        </section>
+
+        <!-- Success Modal -->
+        <div class="modal" id="success-modal">
+            <div class="modal-content success">
+                <div class="modal-body">
+                    <div class="success-icon">🎉</div>
+                    <h3>Custom Cupcake Created!</h3>
+                    <p id="success-message"></p>
+                    <div class="modal-actions">
+                        <button class="btn btn-secondary" onclick="closeSuccessModal()">Create Another</button>
+                        <button class="btn btn-primary" onclick="goToCart()">View Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: info@cupcakedelights.com</p>
+                <p>Phone: (555) 123-4567</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Cupcake Delights. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>
